@@ -3,7 +3,7 @@
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
 
-## [Acceptance Criteria](./user-story-and-acceptance-criteria)
+## [Acceptance Criteria](./acceptance-criteria)
 List of minimum acceptance criteria per feature
 
 ## [Database Schema](./database-schema)
