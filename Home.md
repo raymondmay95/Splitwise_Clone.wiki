@@ -4,8 +4,8 @@ Welcome to the Splitwise_Clone wiki!
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
 
-## [User Story and Acceptance Criteria](./user-story-and-acceptance-criteria)
-List of user stories for each feature and their respective acceptance criteria
+## [Acceptance Criteria](./user-story-and-acceptance-criteria)
+List of minimum acceptance criteria per feature
 
 ## [Database Schema](./database-schema)
 Schema of the PostgresQL database
