@@ -1,5 +1,4 @@
-Welcome to the Splitwise_Clone wiki!
-# Welcome to Passport wiki!
+# Welcome to the MyFair wiki! A clone of SplitWise, a popular payment splitting application.
 
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
