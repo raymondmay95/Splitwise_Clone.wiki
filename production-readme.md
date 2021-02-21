@@ -1,1 +1,2 @@
-blank
+# My Fair
+My Fair, cloned from ***SplitWise***, is a bill splitting app. A bill created by a User of ***My Fair*** will be able to invoice one of their friends with a portion of the bill like a tab at your favorite restaurant, or that little extra popcorn everyone needs at the movie theater.
