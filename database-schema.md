@@ -1,1 +1,1 @@
-blank
+![Database Schema Diagram](https://github.com/raymondmay95/Splitwise_Clone/blob/master/backend/images/DB_SCHEMA.png?raw=true)
