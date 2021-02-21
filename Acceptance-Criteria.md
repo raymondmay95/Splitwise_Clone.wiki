@@ -14,7 +14,7 @@
 - User will be added to database if all form values pass their respective validations.
 # Dashboard:
 - Only available to a logged in user.
-- Will contain three main sections
+- Will contain two main sections
 > ## Left side:
 > will contain a list of friends.
 > will contain a form to search for new friends by email or name
